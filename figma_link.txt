@@ -1,0 +1,5 @@
+FIGMA LINK:
+https://www.figma.com/make/arM3x0R5OZFaiqi5Nncb8m/Di%C3%A1rio-Fotogr%C3%A1fico-com-Tags?t=JLd3X5OEHjMno9L5-1
+
+Inclui:
+Login, Registo, Perfil, Lista Receitas, Passos.
